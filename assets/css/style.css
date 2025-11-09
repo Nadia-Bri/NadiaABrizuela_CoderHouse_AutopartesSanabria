@@ -18,7 +18,7 @@
     font-family: 'Courier New', Courier, monospace;
     font-size: 20px;
 }
-
+/* Aplique cambio para que el fondo del menú respete el color blanco quitando el que viene en boostrap */
 .mi-navbar{
     background-color: #FFFFFF;   
 }
@@ -85,6 +85,16 @@
 .carousel-indicators{
     display: flex;
     margin-top: 20px;
+}
+
+/*agrego estilo al elemento para que al pasar por encima de las opciones del menú pasen a color azul*/
+
+.nav-link:hover{
+    color:blue;
+} 
+
+.dropdown-item:hover{
+    color:blue;
 }
 
 section h2{
@@ -168,6 +178,8 @@ main h3{
     margin: 5px;
     font-size: 17px;
 }
+
+
 
 footer h4{
     color: rgb(13, 10, 29);
